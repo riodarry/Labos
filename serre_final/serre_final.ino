@@ -38,12 +38,12 @@ const int VANNE_OUVERTE = 2038;
 
 const char ETUDIANT_NUMERO[] = "2409626";
 const int MQTT_NUMERO = 6;
-const char WIFI_SSID[] ="TechniquesInformatique-Etudiant";//  "BELL486";//
-const char WIFI_PASS[] =  "shawi123";    //                "E6FDE4563D3D"; 
+const char WIFI_SSID[] ="WIFI_SSID_EXEMPLE";//  "WIFI_SSID_EXEMPLE";//
+const char WIFI_PASS[] =  "MOT_DE_PASSE_EXEMPLE";    //                "WIFI_MOT_DE_PASSE_EXEMPLE"; 
 const char MQTT_SERVER[] = "216.128.180.194";
 const int MQTT_PORT = 1883;
 const char MQTT_USER[] = "etdshawi";
-const char MQTT_PASS[] = "shawi123";
+const char MQTT_PASS[] = "MOT_DE_PASSE_EXEMPLE";
 const unsigned long AT_BAUD_RATE = 115200;
 
 char mqttPublishTopic[12];
